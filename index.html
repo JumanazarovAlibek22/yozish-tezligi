@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Typing Speed Test | WPM | Yozish tezligi sinovi</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>⌨️ Yozish tezligi sinovi | Typing Speed</h1>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-label">⏱️ Vaqt</div><div class="stat-value" id="timer">00:00</div></div>
+        <div class="stat-card"><div class="stat-label">⚡ WPM</div><div class="stat-value" id="wpm">0</div></div>
+        <div class="stat-card"><div class="stat-label">🔤 KPM</div><div class="stat-value" id="kpm">0</div></div>
+        <div class="stat-card"><div class="stat-label">🎯 Aniqlik</div><div class="stat-value" id="accuracy">100%</div></div>
+        <div class="stat-card"><div class="stat-label">✅ To'g'ri</div><div class="stat-value" id="correctCount">0</div></div>
+        <div class="stat-card"><div class="stat-label">❌ Xato</div><div class="stat-value" id="wrongCount">0</div></div>
+    </div>
+
+    <div class="progress-area"><div class="progress-bar" id="progressFill"></div></div>
+
+    <div class="text-card">
+        <div id="displayText"></div>
+    </div>
+
+    <textarea id="userInput" rows="5" placeholder="Matn yozishni boshlang... Test avtomatik boshlanadi" disabled></textarea>
+
+    <div class="button-group">
+        <button id="startBtn">🚀 Testni boshlash</button>
+        <button id="resetBtn" class="reset-btn">🔄 Qayta boshlash</button>
+    </div>
+
+    <div class="result-area" id="resultArea" style="display: none;">
+        <div class="result-title">📊 Yakuniy natija</div>
+        <div><span class="big-score" id="finalWpm">0</span> <span style="color:#94a3b8">WPM</span></div>
+        <div>🎯 Aniqlik: <strong id="finalAcc">0%</strong> &nbsp;|&nbsp; ⌨️ KPM: <strong id="finalKpm">0</strong></div>
+        <div id="feedbackMsg" style="margin-top: 12px; color:#facc15;"></div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
